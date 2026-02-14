@@ -1,0 +1,49 @@
+{
+  "name": "aniccajs",
+  "version": "1.0.0",
+  "description": "A lightweight, immutable JavaScript date library for formatting, manipulation, and business logic.",
+  "main": "index.js",
+  "module": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./methods": "./methods.js"
+  },
+  "files": [
+    "index.js",
+    "methods.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js",
+    "dev": "nodemon test.js"
+  },
+  "keywords": [
+    "date",
+    "time",
+    "aniccajs",
+    "immutable",
+    "format",
+    "timezone",
+    "business-days",
+    "relative-time",
+    "myanmar-date"
+  ],
+  "author": "Nyi Nyi Phone Hlaing",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nyi-nyi-phone-hlaing/aniccajs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nyi-nyi-phone-hlaing/aniccajs/issues"
+  },
+  "homepage": "https://github.com/nyi-nyi-phone-hlaing/aniccajs#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
